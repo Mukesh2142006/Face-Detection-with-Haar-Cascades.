@@ -166,8 +166,11 @@ else:
 ```
 ## Output
 <img width="315" height="341" alt="image" src="https://github.com/user-attachments/assets/11d624bc-4fc0-44c3-a738-7cf22a6fac21" />
+<br>
 <img width="326" height="342" alt="image" src="https://github.com/user-attachments/assets/0604240e-44fc-4513-9952-4cb013687991" />
+<br>
 <img width="362" height="677" alt="image" src="https://github.com/user-attachments/assets/9b47aeda-bc73-4333-97ce-ae25d3cfc66a" />
+<br>
 
 
 
